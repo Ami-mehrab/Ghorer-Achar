@@ -1,0 +1,191 @@
+{
+  "categories": [
+    {
+      "id": "mango",
+      "name_bn": "আমের আচার",
+      "name_en": "Mango Pickle",
+      "aliases_bn": [
+        "কাঁচা আমের আচার",
+        "আম আচার"
+      ],
+      "aliases_en": [
+        "Aam Achar",
+        "Aamer Achar",
+        "Amer Achar",
+        "Raw Mango Pickle"
+      ],
+      "main_ingredient_bn": "কাঁচা আম",
+      "main_ingredient_en": "Unripe mango",
+      "flavour_options": [
+        "sour",
+        "spicy-sour",
+        "sweet-sour",
+        "sweet"
+      ],
+      "notes_bn": "কাঁচা বা আধাপাকা আমের টুকরা, কুচি বা ঝুরি দিয়ে তৈরি হতে পারে।"
+    },
+    {
+      "id": "jolpai",
+      "name_bn": "জলপাইয়ের আচার",
+      "name_en": "Jolpai Pickle",
+      "aliases_bn": [
+        "জলপাই আচার"
+      ],
+      "aliases_en": [
+        "Jolpai Achar",
+        "Jolpaiyer Achar",
+        "Indian Olive Pickle"
+      ],
+      "main_ingredient_bn": "দেশি জলপাই",
+      "main_ingredient_en": "South Asian/Indian olive (jolpai)",
+      "flavour_options": [
+        "sour",
+        "spicy-sour",
+        "sweet-sour"
+      ],
+      "notes_bn": "বাংলাদেশি জলপাইকে ইউরোপীয় অলিভের সঙ্গে গুলিয়ে ফেলা যাবে না।"
+    },
+    {
+      "id": "boroi",
+      "name_bn": "বরইয়ের আচার",
+      "name_en": "Boroi Pickle",
+      "aliases_bn": [
+        "কুলের আচার",
+        "বরই আচার"
+      ],
+      "aliases_en": [
+        "Boroi Achar",
+        "Jujube Pickle"
+      ],
+      "main_ingredient_bn": "বরই/কুল",
+      "main_ingredient_en": "Jujube",
+      "flavour_options": [
+        "sweet-sour",
+        "spicy-sour",
+        "sweet"
+      ],
+      "notes_bn": "ফল গোটা, ফালি বা নরম মাখা ঘন মিশ্রণ হিসেবে থাকতে পারে।"
+    },
+    {
+      "id": "tetul",
+      "name_bn": "তেঁতুলের আচার",
+      "name_en": "Tamarind Pickle",
+      "aliases_bn": [
+        "তেঁতুল আচার"
+      ],
+      "aliases_en": [
+        "Tetul Achar",
+        "Tamarind Achar"
+      ],
+      "main_ingredient_bn": "তেঁতুলের শাঁস",
+      "main_ingredient_en": "Tamarind pulp",
+      "flavour_options": [
+        "sour",
+        "sweet-sour",
+        "spicy-sour"
+      ],
+      "notes_bn": "শাঁস বা পাল্পভিত্তিক ঘন আচার/চাটনি হতে পারে।"
+    },
+    {
+      "id": "amra",
+      "name_bn": "আমড়ার আচার",
+      "name_en": "Amra Pickle",
+      "aliases_bn": [
+        "আমড়া আচার"
+      ],
+      "aliases_en": [
+        "Amra Achar",
+        "Hog Plum Pickle"
+      ],
+      "main_ingredient_bn": "আমড়া",
+      "main_ingredient_en": "Hog plum",
+      "flavour_options": [
+        "sour",
+        "spicy-sour",
+        "sweet-sour"
+      ],
+      "notes_bn": "আমড়া কেটে বা টুকরা করে মশলা দিয়ে আচার করা হয়।"
+    },
+    {
+      "id": "chalta",
+      "name_bn": "চালতার আচার",
+      "name_en": "Chalta Pickle",
+      "aliases_bn": [
+        "চালতা আচার"
+      ],
+      "aliases_en": [
+        "Chalta Achar",
+        "Elephant Apple Pickle"
+      ],
+      "main_ingredient_bn": "চালতা",
+      "main_ingredient_en": "Elephant apple",
+      "flavour_options": [
+        "sour",
+        "sweet-sour",
+        "spicy-sour"
+      ],
+      "notes_bn": "চালতা দিয়ে আচার ও চাটনি দুটোই তৈরি হয়।"
+    },
+    {
+      "id": "garlic",
+      "name_bn": "রসুনের আচার",
+      "name_en": "Garlic Pickle",
+      "aliases_bn": [
+        "রসুন আচার"
+      ],
+      "aliases_en": [
+        "Roshun Achar",
+        "Garlic Achar"
+      ],
+      "main_ingredient_bn": "রসুনের কোয়া",
+      "main_ingredient_en": "Garlic cloves",
+      "flavour_options": [
+        "spicy",
+        "spicy-sour",
+        "sweet-sour"
+      ],
+      "notes_bn": "সম্পূর্ণ কোয়া বা কুচি ব্যবহার হতে পারে; রেসিপি ভেদে স্বাদ ও টেক্সচার বদলায়।"
+    },
+    {
+      "id": "mixed-fruit",
+      "name_bn": "পাঁচমিশালি ফলের আচার",
+      "name_en": "Mixed Fruit Pickle",
+      "aliases_bn": [
+        "মিক্সড আচার",
+        "মিশ্র ফলের আচার"
+      ],
+      "aliases_en": [
+        "Mixed Achar",
+        "Five-fruit Pickle"
+      ],
+      "main_ingredient_bn": "একাধিক ফল",
+      "main_ingredient_en": "Mixed fruits",
+      "flavour_options": [
+        "sweet-sour",
+        "spicy-sour",
+        "mixed"
+      ],
+      "notes_bn": "মিশ্রণ নির্দিষ্ট নয়; বিক্রেতার দেওয়া উপাদান তালিকা ছাড়া ফলের নাম অনুমান করা যাবে না।"
+    },
+    {
+      "id": "chilli",
+      "name_bn": "মরিচের আচার",
+      "name_en": "Chilli Pickle",
+      "aliases_bn": [
+        "কাঁচামরিচের আচার",
+        "নাগা মরিচের আচার"
+      ],
+      "aliases_en": [
+        "Green Chilli Pickle",
+        "Naga Chilli Pickle"
+      ],
+      "main_ingredient_bn": "কাঁচামরিচ/নাগা মরিচ",
+      "main_ingredient_en": "Green chilli / Naga chilli",
+      "flavour_options": [
+        "spicy",
+        "spicy-sour"
+      ],
+      "notes_bn": "ঝালের মাত্রা মরিচের জাত, পরিমাণ ও প্রক্রিয়ার ওপর নির্ভর করে।"
+    }
+  ]
+}
